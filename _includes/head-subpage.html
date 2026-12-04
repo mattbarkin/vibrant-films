@@ -13,7 +13,7 @@
       property="og:title"
       content="San Francisco Video Production: Vibrant Films"
     />
-    <meta property="og:url" content="https://www.vibrantfilms.com/" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
     <meta
       property="og:site_name"
       content="San Francisco Video Production: Vibrant Films"
@@ -28,6 +28,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
     <title>
       San Francisco Video Production: {{ page.title }}
     </title>
