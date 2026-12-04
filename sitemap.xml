@@ -7,17 +7,16 @@ layout: null
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
 
 
 <url>
   <loc>https://www.vibrantfilms.com/</loc>
-  <lastmod>2020-07-14T16:03:36+00:00</lastmod>
+  <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   <priority>1.00</priority>
 </url>
 <url>
   <loc>https://www.vibrantfilms.com/blog</loc>
-  <lastmod>2020-07-14T16:03:36+00:00</lastmod>
+  <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   <priority>0.80</priority>
 </url>
   {% for post in site.posts %}
@@ -28,11 +27,6 @@ layout: null
       <priority>0.64</priority>
     </url>
   {% endfor %}
-<url>
-  <loc>https://www.vibrantfilms.com/index.html</loc>
-  <lastmod>2020-07-14T16:03:36+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
 
 
 </urlset>
